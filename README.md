@@ -1,6 +1,6 @@
 # Hi, I'm Christian 👋
 
-**Site Reliability Engineer · Cloud & Security** — Telecommunications Engineer based in Medellín, Colombia.
+**Cloud Engineer & Cloud Architect · SRE · Cloud & Security** — Telecommunications Engineer based in Medellín, Colombia.
 
 [![CV](https://img.shields.io/badge/CV-cv.cgaviria.com-0A66C2?style=flat-square&logo=googlechrome&logoColor=white)](https://cv.cgaviria.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-cgaviria44-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/cgaviria44)
@@ -8,9 +8,10 @@
 
 10+ years keeping infrastructure up — from ISP networks and bare metal to Kubernetes on AWS. I like platforms that are boring in production: declared in code, observable end to end, secured by default, and with a tested way back when something breaks.
 
-- 🔭 Currently: Cloud Engineer (DevOps) at **GFT Technologies** — AWS, Kubernetes, OpenTofu/Terragrunt
+- 🔭 Currently: Cloud Engineer & Cloud Architect at **GFT Technologies** — AWS, Kubernetes, OpenTofu/Terragrunt for financial services
 - 🧰 Before: Senior SRE at **Cuemby** — Talos Linux, Cilium, Rook Ceph, OpenStack, bare-metal provisioning, SOC 2
 - 🌐 Background in networking and telco: BGP/OSPF, IPv6, GPON, MikroTik
+- 🎤 Speaker at KCD Colombia 2025 and FLISOL Medellín; former network-security research lead at ITM
 - 🏠 Homelab: Raspberry Pi 5 with KVM + MikroTik CHR, TrueNAS, WireGuard, Tailscale
 
 ## ⚙️ Stack & Tooling
