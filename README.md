@@ -1,6 +1,6 @@
 # Hi, I'm Christian 👋
 
-**Cloud Architect & Cloud Engineer @ GFT Technologies** · AWS · Kubernetes · Platform & Data · SRE — Medellín, Colombia
+**Cloud Architect & Cloud Engineer · GFT Technologies** · AWS · Kubernetes · Platform & Data · SRE — Medellín, Colombia
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-cgaviria44-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/cgaviria44)
 [![CV](https://img.shields.io/badge/CV-cv.cgaviria.com-0A66C2?style=flat-square&logo=googlechrome&logoColor=white)](https://cv.cgaviria.com)
